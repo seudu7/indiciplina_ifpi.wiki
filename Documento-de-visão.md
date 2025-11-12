@@ -3,7 +3,7 @@ Delimitar as características do projeto. Descrever o que se trata,deixando clar
 
 # 2. Problema
 ## 2.1 Instrução do Problema
-|     |      |
+|   |   |
 |---|---|
 |**O problema é**|descrevendo o problema.|
 |**O que acontece**|descrever o que afeta, quem afeta.|
